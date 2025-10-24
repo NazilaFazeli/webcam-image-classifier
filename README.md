@@ -48,9 +48,6 @@ Please make sure you have forked the repo and set up a new virtual environment. 
 
 
 ## Optional Extensions
-
-- Modify the CNN architecture (e.g., add/remove layers).
-- Change the number of epochs to see its effect on training.
 - Experiment with different datasets (e.g., MNIST digits, CIFAR-10).
 - Implement data augmentation to improve model performance.
 
