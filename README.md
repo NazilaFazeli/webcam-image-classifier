@@ -60,4 +60,4 @@ Please make sure you have forked the repo and set up a new virtual environment. 
 - Training on CPU is fast, but using a GPU will make it faster.
 - Focus on understanding the workflow rather than achieving perfect accuracy.
 
-### N.B. Do not clone a git repository inside another git repository! So please do the git clone ... command in a directory that is not already a git repository !
+### N.B. (TASK 11) Do not clone a git repository inside another git repository! So please do the git clone ... command in a directory that is not already a git repository !
