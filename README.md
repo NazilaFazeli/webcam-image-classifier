@@ -1,15 +1,16 @@
-# Mini Fashion MNIST Image Classifier
+# Webcam Image Classifier
 
-A beginner-friendly Convolutional Neural Network (CNN) built on the **Fashion MNIST** dataset.  
+A beginner-friendly Convolutional Neural Network (CNN) built on the **cifar100** dataset.  
 This project is designed for local Jupyter Notebook usage and focuses on the core concepts of deep learning with a simple, hands-on approach.
 
 ## Objectives
 
 - Understand the structure of a CNN.
 - Learn how to preprocess image data for deep learning.
-- Train and evaluate a model on the Fashion MNIST dataset.
+- Train and evaluate a model on the cifar100 dataset.
 - Make predictions and visualize results.
 - Explore basic model performance metrics.
+- Create a standalone application.
 - 
 ## Setup
 
@@ -47,14 +48,4 @@ Please make sure you have forked the repo and set up a new virtual environment. 
   ```
 
 
-## Optional Extensions
-- Experiment with different datasets (e.g., MNIST digits, CIFAR-10).
-- Implement data augmentation to improve model performance.
-
-## Tips
-
-- Fashion MNIST contains **10 categories** of clothing items (t-shirt, trouser, pullover, dress, etc.).
-- Training on CPU is fast, but using a GPU will make it faster.
-- Focus on understanding the workflow rather than achieving perfect accuracy.
-
-### N.B. (TASK 11) Do not clone a git repository inside another git repository! So please do the git clone ... command in a directory that is not already a git repository !
+### N.B. Do not clone a git repository inside another git repository! So please do the git clone ... command in a directory that is not already a git repository !
