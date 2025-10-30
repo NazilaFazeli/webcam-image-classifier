@@ -1,4 +1,5 @@
 tensorflow>=2.12
+tensorflow-datasets
 numpy
 matplotlib
 jupyter
